@@ -1,0 +1,113 @@
+ <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BCN Reformas — Reformas y Servicios</title>
+  <meta name="description" content="BCN Reformas - Reformas y servicios en general. Contacto: 632 218 868 | +34 932 681 677" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="brand">
+        <div class="brand-box">BCN</div>
+        <div class="logo">
+          <h1>BCN REFORMAS</h1>
+          <p>Reformas y servicios en general</p>
+          <div class="meta">Gerente General: <strong>Waheed Elahi</strong></div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Servicios</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="background-image:url('project1.jpg');">
+      <div class="card hero-card">
+        <h2>Calidad en reformas y rehabilitación</h2>
+        <p class="lead">Proyectos de reforma integral, rehabilitación de fachadas y pequeñas obras. Gestión técnica y permisos — equipo profesional a tu servicio.</p>
+        <div class="cta">
+          <a class="btn" href="tel:+34632218868">Llámanos: 632 218 868</a>
+          <a class="btn whatsapp-btn" href="https://wa.me/34632218868" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="card service">
+        <h3>Reformas de vivienda</h3>
+        <p class="meta">Cocinas, baños, tirado de muros y redistribuciones. Gestión integral.</p>
+      </div>
+      <div class="card service">
+        <h3>Rehabilitación de fachadas</h3>
+        <p class="meta">Soluciones frente a patologías, revestimientos y aislamientos.</p>
+      </div>
+      <div class="card service">
+        <h3>Proyectos y licencias</h3>
+        <p class="meta">Oficina técnica propia: tramitación, dirección de obra y proyectos.</p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="card">
+        <h3>Sobre BCN Reformas</h3>
+        <p>BCN Reformas ofrece soluciones integrales en reformas y servicios generales. Con capacidad para coordinar diseño, permisos y ejecución, garantizamos acabados profesionales y materiales de calidad.</p>
+        <p>Contacto directo con <strong>Waheed Elahi</strong> para una valoración sin compromiso.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h3>Proyectos recientes</h3>
+      <div class="projects-grid">
+        <div class="project card"><img src="project1.jpg" alt="Proyecto 1" /></div>
+        <div class="project card"><img src="project2.jpg" alt="Proyecto 2" /></div>
+        <div class="project card"><img src="project3.jpg" alt="Proyecto 3" /></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Contacto</h3>
+      <div class="contact-grid">
+        <div class="card">
+          <p><strong>Teléfono / WhatsApp:</strong> <a href="tel:+34632218868">632 218 868</a></p>
+          <p><strong>Teléfono fijo:</strong> <a href="tel:+34932681677">+34 932 681 677</a></p>
+          <p><strong>Gerente:</strong> Waheed Elahi</p>
+          <p>Envíanos un mensaje por WhatsApp o rellena el formulario para presupuesto.</p>
+          <div class="cta">
+            <a class="btn whatsapp-btn" href="https://wa.me/34632218868" target="_blank">Abrir WhatsApp</a>
+            <a class="btn" href="#contact-form">Solicitar presupuesto</a>
+          </div>
+        </div>
+
+        <div class="card" id="contact-form">
+          <form onsubmit="return sendMessage(event)">
+            <label>Nombre</label>
+            <input required />
+            <label>Teléfono / WhatsApp</label>
+            <input required />
+            <label>Mensaje / Detalles de la obra</label>
+            <textarea required rows="5"></textarea>
+            <button class="btn" type="submit">Enviar solicitud</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© <strong>BCN Reformas</strong> — Reformas y servicios en general</div>
+      <div class="meta">Contacto: 632 218 868 | +34 932 681 677 — Gerente: Waheed Elahi</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
